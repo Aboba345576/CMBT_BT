@@ -1,0 +1,7 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"Ob_player_var1","order":2,"path":"objects/Ob_player_var1/Ob_player_var1.yy",},
+    {"name":"Sp_player_var1","order":1,"path":"sprites/Sp_player_var1/Sp_player_var1.yy",},
+  ],
+}
